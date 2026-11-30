@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-11-23T11:44:13.346Z",
+  "generatedAt": "2026-11-30T12:53:40.486Z",
   "trending": [
+    {
+      "path": "/article/samsung-tizen3-kbs-live-bc250",
+      "views": 438,
+      "avgSec": 0,
+      "reason": "top_post"
+    },
     {
       "path": "/article/gwanggyo-mochiga",
       "views": 3,
-      "avgSec": 0,
-      "reason": "top_post"
+      "avgSec": 120.62,
+      "reason": "amplify"
+    },
+    {
+      "path": "/article/anyang-ottogi-hamtaehall-rolypoly-review",
+      "views": 1,
+      "avgSec": 113.8,
+      "reason": "amplify"
+    },
+    {
+      "path": "/article/apptech-income-august-2026",
+      "views": 1,
+      "avgSec": 115.57,
+      "reason": "amplify"
     }
   ]
 }

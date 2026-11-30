@@ -1,78 +1,70 @@
 {
-  "topPost": "/article/gwanggyo-mochiga",
-  "topPostViews": 3,
+  "topPost": "/article/samsung-tizen3-kbs-live-bc250",
+  "topPostViews": 438,
   "relatedSuggestions": [
-    "/gwanggyo-mochiga/"
+    "/samsung-tizen3-kbs-live-bc250/",
+    "/amd-bc250-local-ai-server-project/"
   ],
-  "amplifyCandidates": [],
-  "fixCandidates": [
+  "amplifyCandidates": [
     {
       "path": "/article/gwanggyo-mochiga",
       "views": 3,
-      "avgSec": 8.44
+      "avgSec": 120.62
     },
     {
       "path": "/article/anyang-ottogi-hamtaehall-rolypoly-review",
       "views": 1,
-      "avgSec": 2.47
+      "avgSec": 113.8
     },
     {
       "path": "/article/apptech-income-august-2026",
       "views": 1,
-      "avgSec": 0
-    },
+      "avgSec": 115.57
+    }
+  ],
+  "fixCandidates": [
     {
-      "path": "/article/apptech-income-september-2026",
-      "views": 1,
-      "avgSec": 9.56
-    },
-    {
-      "path": "/article/ganghwa-cafe-in-bunjae-review",
+      "path": "/article/allowance-300k-01",
       "views": 1,
       "avgSec": 0
     },
     {
-      "path": "/article/phaser4-apex-seoul-7way-vehicle-asset-compiler",
+      "path": "/article/phaser4-apex-seoul-headlight-dual-emitter",
       "views": 1,
-      "avgSec": 6.12
-    },
-    {
-      "path": "/article/phaser4-apex-seoul-analog-hud-turbo-character",
-      "views": 1,
-      "avgSec": 5.06
-    },
-    {
-      "path": "/article/phaser4-apex-seoul-crt-vhs-shader",
-      "views": 1,
-      "avgSec": 6.54
-    },
-    {
-      "path": "/article/phaser4-apex-seoul-loading-scenes-and-garage-assets",
-      "views": 1,
-      "avgSec": 2.08
-    },
-    {
-      "path": "/article/phaser4-apex-seoul-local-records-and-reset",
-      "views": 1,
-      "avgSec": 2.01
+      "avgSec": 4.12
     },
     {
       "path": "/article/phaser4-apex-seoul-mobile-controls-motion-pwa",
       "views": 1,
-      "avgSec": 2.55
+      "avgSec": 8.79
     },
     {
-      "path": "/article/phaser4-apex-seoul-stuck-recovery",
+      "path": "/article/phaser4-isometric-minesweeper-difficulty-timer-render-polish",
       "views": 1,
-      "avgSec": 2.91
+      "avgSec": 6.51
     },
     {
-      "path": "/article/raycasting-pseudo-3d",
+      "path": "/article/samsung-tizen3-kbs-live-bc250",
       "views": 1,
-      "avgSec": 5.01
+      "avgSec": 9.19
     },
     {
-      "path": "/article/uiwang-bajirak-kalguksu",
+      "path": "/article/samsung-tizen3-kbs-live-bc250",
+      "views": 1,
+      "avgSec": 0
+    },
+    {
+      "path": "/article/samsung-tizen3-kbs-live-bc250",
+      "views": 1,
+      "avgSec": 0
+    },
+    {
+      "path": "/article/samsung-tizen3-kbs-live-bc250",
+      "views": 1,
+      "avgSec": 0
+    },
+    {
+      "path": "/article/samsung-tizen3-kbs-live-bc250",
       "views": 1,
       "avgSec": 0
     }
