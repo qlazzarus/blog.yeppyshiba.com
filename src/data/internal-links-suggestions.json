@@ -1,54 +1,94 @@
 {
-  "topPost": "/article/samsung-tizen3-kbs-live-bc250",
-  "topPostViews": 18,
+  "topPost": "/article/apptech-income-september-2026",
+  "topPostViews": 3,
   "relatedSuggestions": [
-    "/samsung-tizen3-kbs-live-bc250/",
-    "/amd-bc250-local-ai-server-project/"
+    "/apptech-income-september-2026/",
+    "/apptech-income-august-2026/",
+    "/apptech-income-july-2026/",
+    "/apptech-income-june-2026/",
+    "/apptech-income-may-2026/",
+    "/apptech-to-small-investing/"
   ],
-  "amplifyCandidates": [],
+  "amplifyCandidates": [
+    {
+      "path": "/article/amd-bc250-local-ai-server-project",
+      "views": 1,
+      "avgSec": 224.1
+    }
+  ],
   "fixCandidates": [
     {
-      "path": "/article/20260510-morning-ride",
+      "path": "/article/apptech-income-september-2026",
+      "views": 3,
+      "avgSec": 5
+    },
+    {
+      "path": "/article/samsung-tizen3-kbs-live-bc250",
+      "views": 3,
+      "avgSec": 6.82
+    },
+    {
+      "path": "/article/apptech-income-august-2026",
       "views": 2,
-      "avgSec": 2.92
+      "avgSec": 3.53
     },
     {
-      "path": "/article/phaser4-apex-seoul-crt-vhs-shader",
-      "views": 2,
-      "avgSec": 8.72
-    },
-    {
-      "path": "/article/phaser4-apex-seoul-local-records-and-reset",
-      "views": 2,
-      "avgSec": 4.63
-    },
-    {
-      "path": "/article/20260525-dahon-dash-d16-evening-ride",
+      "path": "/article/bundang-cafe-deerhill-review",
       "views": 1,
       "avgSec": 0
     },
     {
-      "path": "/article/20260606-evening-ride",
+      "path": "/article/game-of-life",
       "views": 1,
       "avgSec": 0
     },
     {
-      "path": "/article/anyang-ottogi-hamtaehall-rolypoly-review",
+      "path": "/article/image-drm-implementation",
       "views": 1,
       "avgSec": 0
     },
     {
-      "path": "/article/newborn-loan-review",
+      "path": "/article/my-browser-gone",
       "views": 1,
       "avgSec": 0
     },
     {
-      "path": "/article/phaser4-apex-seoul-analog-hud-turbo-character",
+      "path": "/article/phaser4-apex-seoul-mobile-controls-motion-pwa",
       "views": 1,
       "avgSec": 0
     },
     {
-      "path": "/article/phaser4-apex-seoul-loading-scenes-and-garage-assets",
+      "path": "/article/phaser4-apex-seoul-vehicle-profiles-rpm-retry",
+      "views": 1,
+      "avgSec": 0
+    },
+    {
+      "path": "/article/suwon-chungung-lake-hodunamu-cafe",
+      "views": 1,
+      "avgSec": 9.51
+    },
+    {
+      "path": "/article/suwon-pino-bakery",
+      "views": 1,
+      "avgSec": 0
+    },
+    {
+      "path": "/article/thinking-math-geometry-proof",
+      "views": 1,
+      "avgSec": 0
+    },
+    {
+      "path": "/article/thinking-math-negative-coordinates",
+      "views": 1,
+      "avgSec": 0
+    },
+    {
+      "path": "/article/thinking-math-remainder",
+      "views": 1,
+      "avgSec": 0
+    },
+    {
+      "path": "/article/uiwang-jeju-eunhine-haejangguk",
       "views": 1,
       "avgSec": 0
     }
